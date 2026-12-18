@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TravelLine · 旅行规划</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/refresh.css"><link rel="stylesheet" href="/account.css"><link rel="stylesheet" href="/checkins.css"></head>
+<body class="auth-locked">
+<section id="authGate" aria-live="polite"><div class="loginCard"><p class="loginBrand">TravelLine</p><h1>正在验证登录状态…</h1><p>即将开启你的下一段旅程</p></div></section>
+<header><strong><svg width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#3163F5"/><path d="M6 17L29 7L19 30L16 20L6 17Z" fill="white"/><path d="M16 20L25 11" stroke="#3163F5" stroke-width="2"/></svg>TravelLine</strong>
+<nav><button data-action="edit">行程规划</button><button data-action="list">我的行程</button></nav>
+<div class="actions"><button id="sync" hidden></button><button id="profile" data-action="login">登录</button><button class="soft" data-action="new">＋ 新建行程</button></div></header>
+<main><aside><section id="panel"></section><footer id="foot"></footer></aside>
+<article><div id="map"></div>
+<form id="search"><button id="city" type="button" data-action="cities">杭州 ﹀</button><input id="keyword" autocomplete="off" placeholder="搜索景点、酒店或地址" required><button>搜索</button></form>
+<div id="results" hidden></div><div id="tools"><button data-action="fit">全览</button><button data-action="in">＋</button><button data-action="out">−</button></div>
+<div id="hint">正在接入高德地图…</div></article></main>
+<dialog id="modal"></dialog><script type="module" src="/app.js"></script></body></html>

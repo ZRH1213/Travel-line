@@ -1,0 +1,46 @@
+#profile img{width:30px;height:30px;border-radius:50%;vertical-align:middle;margin-right:7px}
+.codeRow,.accountRow,.avatarRow,.albumActions,.stampHead{display:flex;gap:12px;align-items:center}
+.codeRow input{flex:1;width:0}
+.codeRow .soft{padding:11px 14px}
+button:disabled{opacity:.55;cursor:wait}
+.error.ok{color:#16715e}
+#account .primary,#auth .primary{margin:0}
+#profileForm{display:grid;gap:10px}
+#profileForm>label{display:grid;gap:5px;font-weight:600}
+#profileForm input{font-weight:400}
+.accountRow{justify-content:space-between}
+#mailAddress{min-width:0;overflow-wrap:anywhere}
+.accountRow>button{flex:none}
+#face,#face img{width:74px;height:74px;border-radius:50%}
+#face{display:grid;place-items:center;background:#eeeaff;color:var(--blue);font-size:30px;font-weight:700}
+.avatarRow small{display:block}
+.uploadFace{position:relative;color:var(--blue);font-weight:600;cursor:pointer}
+#logout,#clearFace{color:#a54438}
+.uploadFace input,.shots input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;padding:0}
+dialog:has(#album){width:min(540px,96vw);padding:22px 24px}
+#album{--mint:#087b69;display:grid;gap:12px}
+.diaryTop{display:grid;gap:3px;padding:14px 16px;border-radius:14px;background:#e5f7ef;color:#125249}
+.stamp{padding:14px 0;border-bottom:1px solid #e7efeb}
+.stampHead strong{font-size:16px;letter-spacing:0;overflow-wrap:anywhere}
+.stampHead .num{background:#e1f5ee;color:var(--mint)}
+.stampHead em{color:var(--mint);font-size:13px;margin-left:auto}
+.shots{display:flex;gap:10px;margin:10px 0 0 40px}
+.shots>div,.shots>label{width:min(30%,110px);aspect-ratio:1.18;position:relative;border-radius:13px}
+.shots img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.shots button{position:absolute;right:4px;top:4px;border-radius:50%;background:#132522b8;color:white;font-size:18px;line-height:24px;padding:0;width:24px}
+.shots>label{display:flex;flex-direction:column;place-items:center;justify-content:center;color:var(--mint);font-size:12px;background:#f3fbf8;border:1px dashed #88bcae}
+.shots span{font-size:21px;line-height:1.2}
+.shots>label:focus-within,.uploadFace:focus-within{outline:2px solid var(--mint,#6047ea)}
+#album [role=status]{font-size:14px;color:#9c471e}
+#album [role=status]:empty{display:none}
+#album .primary{margin:0;background:#087b69;box-shadow:none}
+#compose,.albumActions{position:sticky;bottom:0}
+.albumActions{background:white}
+.albumActions button{flex:1;white-space:nowrap}
+.albumActions a{flex:2;text-align:center;text-decoration:none;font-weight:600}
+dialog:has(.posterView){width:min(1100px,96vw,calc(120dvh + 48px))}
+.posterView{border-radius:16px;overflow:hidden;background:#edf7f0}
+.posterView img{display:block;width:100%}
+footer:has([data-action=checkin]) button{flex:1;padding:14px 5px;font-size:15px}
+footer [data-action=checkin]{background:#dcf6ec;color:#0b715f;border-radius:17px}
+@media(max-width:760px){#profile:has(img){font-size:0;padding:2px}#profile img{margin:0}dialog:has(#album){padding:14px}.shots{margin-left:0}.stampHead{gap:8px}}

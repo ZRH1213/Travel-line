@@ -1,0 +1,15 @@
+**
+!package.json
+!package-lock.json
+!server.js
+!app.js
+!export.js
+!index.html
+!postcard.png
+!style.css
+!refresh.css
+!account.css
+!checkins.css
+!src/
+src/**
+!src/*.js

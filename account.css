@@ -1,0 +1,36 @@
+.actions{display:flex;align-items:center;gap:10px}
+#authGate[hidden]{display:none}
+body.auth-locked>header,body.auth-locked>main,body.auth-locked>dialog{display:none}
+#authGate{min-height:100dvh;display:grid;place-items:center;padding:40px 20px;background:radial-gradient(ellipse at 15% 20%,#e6dfff,transparent 52%),radial-gradient(ellipse at 90% 85%,#dff5ee,transparent 45%),#f6f5fc;overflow:auto}
+.loginCard{width:min(440px,100%);padding:30px;border-radius:25px;background:#ffffffec;box-shadow:0 20px 80px #38235a14}
+.loginCard h1{font-size:26px;line-height:1.4}
+.loginBrand{font-weight:700;letter-spacing:.5px;color:#6047ea;margin-bottom:16px;font-size:15px}
+.loginLead{color:#79738b;font-size:14px;margin:9px 0 22px}
+#authGate #auth{margin-bottom:0}
+@media(max-width:480px){#authGate{padding:18px 14px}.loginCard{padding:24px 20px}.loginCard h1{font-size:24px}}
+.actions .soft{background:#211d37;color:white;border-radius:24px}
+#profile{max-width:120px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#sync{color:#66758b;font-size:12px;cursor:default;font-weight:400}
+#sync.failure{background:#fff1e4;color:#a33d00;position:fixed;top:72px;right:20px;z-index:30;cursor:pointer;max-width:84vw}
+#account,#auth{display:grid;align-items:stretch;gap:12px;margin:16px 0 4px}
+#account strong{font-size:19px;overflow-wrap:anywhere}
+#auth label{display:grid;gap:7px;font-weight:600}
+#auth input{font-weight:400}
+#auth .primary{margin:0}
+#auth small{text-align:center}
+.error{color:#b54129;font-size:14px}
+.error:empty{display:none}
+.durationInfo{display:grid;gap:10px}
+.durationInfo a{color:var(--blue)}
+.durationInfo .soft{justify-self:start}
+.item small{font-size:11.5px}
+@media(max-width:920px){#sync:not(.failure){display:none}}
+@media(max-width:760px){
+  header{gap:3px;padding:0 7px}
+  header strong{font-size:16px}
+  .actions{gap:2px}
+  #profile{max-width:68px}
+  .actions .soft,nav button,#profile{padding:7px;font-size:12px}
+  #profile{min-width:36px}
+}
+@media(max-width:390px){header strong{font-size:0;gap:0}}

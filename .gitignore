@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.qa/
+coverage/
+data/
+*.sqlite*
+
+# 本地宣传素材与课程提交包（含成员信息）
+/promo/
+/TravelLine-*.zip
